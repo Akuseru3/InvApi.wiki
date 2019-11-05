@@ -7,13 +7,13 @@ Lo primero que debemos hacer es crear la ubicación donde queremos iniciar nuest
 
 Se debe crear un archivo package.json con el comando npm init -y, o de forma manual se crea ese archivo tipo json y se ingresa la siguiente información:
 
-`{`
-  `"name": "node-api-postgres",`
-  `"version": "1.0.0",`
-  `"description": "RESTful API with Node.js, Express, and PostgreSQL",`
-  `"main": "index.js",`
-  `"license": "MIT"`
-`}`
+``{
+  "name": "node-api-postgres",
+  "version": "1.0.0",
+  "description": "RESTful API with Node.js, Express, and PostgreSQL",
+  "main": "index.js",
+  "license": "MIT"
+}``
 
 Debemos instalar Express para el servidor y node-postgres (pg) para poder conectarnos a PostgreSQL. Para hacer la instalación ingresamos a la línea de comandos e ingresamos el siguiente comando.
 * npm i express pg
