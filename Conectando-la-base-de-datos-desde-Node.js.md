@@ -48,9 +48,11 @@ Para acceder a estas funciones desde index.js, necesitaremos exportarlas en el a
   `updateUser,`\
   `deleteUser,`\
 `}`\
+
 ## Completando la configuración
 Ahora que tenemos todas nuestras consultas, lo último que debemos hacer es colocarlas en el archivo index.js y crear rutas de punto final para todas las funciones de consulta que creamos.
 Para obtener todas las funciones exportadas de queries.js, necesitaremos el archivo y lo asignaremos a una variable.
+
 `const db = require('./queries')`
 Ahora para cada endpoint, estableceremos el método de solicitud HTTP, la ruta URL del endpoint y la función relevante.
 `app.get('/productos, db.getProducts)`\
@@ -58,8 +60,11 @@ Ahora para cada endpoint, estableceremos el método de solicitud HTTP, la ruta U
 `app.post('/ productos, db.createProduct)`\
 `app.put('/ productos /:id', db.updateProduct)`\
 `app.delete('/ productos /:id', db.deleteProduct)`\
+
 Ahora si se vuelve a correr el archivo index.js se debe de estar corriendo el servidor, la base de datos.
+
 * node index.js
+
 Pero ¿cómo podemos probar nuestras solicitudes POST, PUT y DELETE?
 Esto se puede hacer con curl, una herramienta de línea de comandos que ya está disponible en su terminal. A continuación, se muestran ejemplos que puede ejecutar en la línea de comandos para probar todos los protocolos.
 
