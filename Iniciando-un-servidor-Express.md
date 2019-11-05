@@ -22,8 +22,8 @@ Debemos instalar Express para el servidor y node-postgres (pg) para poder conect
 Ahora debemos crear un archivo index.js, que usaremos como punto de entrada para nuestro servidor. En la parte superior, necesitaremos el módulo express, y configuraremos las variables de nuestra aplicación y puerto.
 (A continuación, se presenta el código de configuración)
 
-`const express = require('express')
-const bodyParser = require('body-parser')
+`const express = require('express')`\
+`const bodyParser = require('body-parser')
 const app = express()
 const port = 3000
 app.use(bodyParser.json())
