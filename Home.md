@@ -1,4 +1,5 @@
 # Generando una base de datos postgreSQL
+
      Para iniciar la creación de nuestro api primero necesitamos tener una base de datos funcionando. En este caso se utilizará una base de datos PostgreSQL y pgAdmin4 para su manejo. En caso de que no se tenga instalado PostgreSQL o pgAdmin 4 se puede obtener del siguiente enlace: https://www.postgresql.org/download/windows/.
 Una vez tenemos instalados los programas necesarios podemos iniciar nuestra creación de la base de datos abriendo pgAdmin 4. Primero debemos crear un login con el cual nos conectaremos a la base de datos desde programas externos.
  
