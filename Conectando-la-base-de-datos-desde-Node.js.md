@@ -13,11 +13,12 @@ Ejemplo:
 ## Creando rutas
 Nuestro objetivo es permitir las operaciones de GET, POST, PUT y DELETE  en nuestra api por lo que tenemos que crear rutas para cada punto y una función que corresponda a cada consulta.
 Vamos a crear seis funciones para seis rutas, como se ve en la lista a continuación. Primero, revisaremos y crearemos todas las funciones para cada ruta, luego exportaremos las funciones para que sean accesibles:
-•GET — /users | getProducts()
-•GET — /users/:id | getProductsId()
-•POST — users | createProduct()
-•PUT — /users/:id | updateProduct()
-•DELETE — /users/:id | deleteProduct ()
+
+* GET — /users | getProducts()
+* GET — /users/:id | getProductsId()
+* POST — users | createProduct()
+* PUT — /users/:id | updateProduct()
+* DELETE — /users/:id | deleteProduct ()
 
 En index.js, creamos un app.get () para el endpoint raíz con una función en él. Ahora en queries.js, crearemos endpoints que mostrarán todos los productos, mostrarán un solo producto, crearán un nuevo producto, actualizarán un producto existente y eliminarán un producto.
 ## GETProducts
