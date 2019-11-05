@@ -8,4 +8,4 @@ La guia de como desarrollar un API se encuentra en las siguientes paginas:
 
 [Conectando la base de datos desde Node.js](https://github.com/Akuseru3/InvApi/wiki/Conectando-la-base-de-datos-desde-Node.js)
 
-[Programa adicionales usados para la utilizacion del API.](https://github.com/Akuseru3/InvApi/wiki/Conectando-la-base-de-datos-desde-Node.js)
+[Programa adicionales usados para la utilizacion del API.](https://github.com/Akuseru3/InvApi/wiki/5.-Programa-adicionales-usados-para-la-utilizacion-del-API.)
