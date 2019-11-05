@@ -30,6 +30,7 @@ Para nuestra solicitud de id, usaremos una cláusula WHERE para desplegar los re
 ![image](https://user-images.githubusercontent.com/49501942/68172488-5f642f80-ff3d-11e9-99d3-951f0078b693.png)
 ## CreateNewProduct
 La API llevará una solicitud GET y POST al endpoint/ product. En la solicitud POST, agregaremos un nuevo producto.
+
 ![image](https://user-images.githubusercontent.com/49501942/68172508-730f9600-ff3d-11e9-9d2e-d3e56bf0267b.png)
 ## updateProduct.
 El endopoint / users /: id también tomará dos solicitudes HTTP: la GET que creamos para getProductById, y también una PUT, para modificar un producto existente. Para esta consulta, combinaremos lo que aprendimos en GET y POST para usar la cláusula UPDATE.
