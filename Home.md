@@ -2,11 +2,11 @@ Esta es la wiki de la investigación 2 del curso Introduccion al desarrollo de p
 
 La guia de como desarrollar un API se encuentra en las siguientes paginas:
 
-[Click here](wiki/InvApi::Generando una base de datos postgreSQL)
+[Click here](wiki/Generando una base de datos postgreSQL)
 
-[Click here](wiki/InvApi::Iniciando un servidor Express)
+[Click here](wiki/Iniciando un servidor Express)
 
-[Click here](wiki/InvApi::Conectando la base de datos desde Node.js)
+[Click here](wiki/Conectando la base de datos desde Node.js)
 
 
 .
