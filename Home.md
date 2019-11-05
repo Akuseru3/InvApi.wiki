@@ -2,11 +2,11 @@ Esta es la wiki de la investigación 2 del curso Introduccion al desarrollo de p
 
 La guia de como desarrollar un API se encuentra en las siguientes paginas:
 
-[Click here](https://github.com/Akuseru3/InvApi/wiki/Conectando-la-base-de-datos-desde-Node.js)
+[Generando una base de datos postgreSQL](https://github.com/Akuseru3/InvApi/wiki/Generado-una-base-de-datos-postgresSQL)
 
-[Click here](https://github.com/Akuseru3/InvApi/wiki/Conectando-la-base-de-datos-desde-Node.js)
+[Iniciando un servidor Express](https://github.com/Akuseru3/InvApi/wiki/Iniciando-un-servidor-Express)
 
-[Click here](https://github.com/Akuseru3/InvApi/wiki/Conectando-la-base-de-datos-desde-Node.js)
+[Conectando la base de datos desde Node.js](https://github.com/Akuseru3/InvApi/wiki/Conectando-la-base-de-datos-desde-Node.js)
 
 
 .
