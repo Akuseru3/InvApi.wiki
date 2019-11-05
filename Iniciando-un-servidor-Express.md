@@ -1,4 +1,4 @@
-Iniciando un servidor Express
+# Iniciando un servidor Express
 
 En este punto hemos finalizado la creación y configuración de base de datos postgres, y podemos iniciar con la configuración de nuestra aplicación en Node.js y un servidor Express.
 Lo primero que debemos hacer es crear la ubicación donde queremos iniciar nuestra aplicación. Usando el comando mkdir ‘nombre’ en la ubicación donde queremos crear nuestra carpeta e ingresar al a esa carpeta con el comando cd ‘nombre’. Como se aprecia en la siguiente ilustración.
