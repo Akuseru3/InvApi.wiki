@@ -9,6 +9,7 @@ Se debe crear un archivo package.json con el comando npm init -y, o de forma man
 
 `{
   "name": "node-api-postgres",
+
   "version": "1.0.0",
   "description": "RESTful API with Node.js, Express, and PostgreSQL",
   "main": "index.js",
