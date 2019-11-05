@@ -7,13 +7,13 @@ Lo primero que debemos hacer es crear la ubicación donde queremos iniciar nuest
 
 Se debe crear un archivo package.json con el comando npm init -y, o de forma manual se crea ese archivo tipo json y se ingresa la siguiente información:
 
-{
-  "name": "node-api-postgres",
-  "version": "1.0.0",
-  "description": "RESTful API with Node.js, Express, and PostgreSQL",
-  "main": "index.js",
-  "license": "MIT"
-}
+`{`
+  `"name": "node-api-postgres",`
+  `"version": "1.0.0",`
+  `"description": "RESTful API with Node.js, Express, and PostgreSQL",`
+  `"main": "index.js",`
+  `"license": "MIT"`
+`}`
 
 Debemos instalar Express para el servidor y node-postgres (pg) para poder conectarnos a PostgreSQL. Para hacer la instalación ingresamos a la línea de comandos e ingresamos el siguiente comando.
 * npm i express pg
@@ -21,28 +21,27 @@ Debemos instalar Express para el servidor y node-postgres (pg) para poder conect
 Ahora debemos crear un archivo index.js, que usaremos como punto de entrada para nuestro servidor. En la parte superior, necesitaremos el módulo express, y configuraremos las variables de nuestra aplicación y puerto.
 (A continuación, se presenta el código de configuración)
 
-const express = require('express')
-const bodyParser = require('body-parser')
-const app = express()
-const port = 3000
-
-app.use(bodyParser.json())
-app.use(
-  bodyParser.urlencoded({
-    extended: true,
-  })
-)
+`const express = require('express')`
+`const bodyParser = require('body-parser')`
+`const app = express()`
+`const port = 3000`
+`app.use(bodyParser.json())`
+`app.use(`
+  `bodyParser.urlencoded({`
+    `extended: true,`
+  `})`
+`)`
 
 También agregamos una ruta que busque un GET en la raíz ( / ) del URL y retorne información general en forma de JSON .
 
-app.get('/', (request, response) => {
-  response.json({ info: 'Node.js, Express, and Postgres API' })
-})
+`app.get('/', (request, response) => {`
+  `response.json({ info: 'Node.js, Express, and Postgres API' })`
+`})`
 
 Ahora vamos a configurar la aplicación para escuchar en el puerto que se requiera.
-app.listen(port, () => {
-  console.log(`App running on port ${port}.`)
-})
+`app.listen(port, () => {`
+  `console.log(`App running on port ${port}.`)`
+`})`
 
 Finalmente podemos guardar el archivo y en la línea de comandos podemos iniciar el servidor con el siguiente comando.
 * node index.js
