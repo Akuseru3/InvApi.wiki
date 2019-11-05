@@ -33,9 +33,9 @@ Ahora debemos crear un archivo index.js, que usaremos como punto de entrada para
 `)`
 
 También agregamos una ruta que busque un GET en la raíz ( / ) del URL y retorne información general en forma de JSON .
-  `app.get('/', (request, response) => {`\
-  `response.json({ info: 'Node.js, Express, and Postgres API' })`\
-`})`
+  `app.get('/', (request, response) => {`
+  response.json({ info: 'Node.js, Express, and Postgres API' })
+})`
 
 Ahora vamos a configurar la aplicación para escuchar en el puerto que se requiera.
 `app.listen(port, () => {`\
