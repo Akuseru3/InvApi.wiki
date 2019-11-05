@@ -38,9 +38,9 @@ También agregamos una ruta que busque un GET en la raíz ( / ) del URL y retorn
 })`
 
 Ahora vamos a configurar la aplicación para escuchar en el puerto que se requiera.
-`app.listen(port, () => {`\
-  `console.log(`App running on port ${port}.)`\
-`})`
+app.listen(port, () => {
+  console.log(`App running on port ${port}.)
+})
 
 Finalmente podemos guardar el archivo y en la línea de comandos podemos iniciar el servidor con el siguiente comando.
 * node index.js
